@@ -29,5 +29,5 @@ From API integrations to event-driven workflows, I focus on solving real busines
 
 ## 📊 GitHub Stats:
 
-![Aman's GitHub Stats](https://github-readme-stats.vercel.app/api?username=AmanYaqoob&show_icons=true&theme=dark)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=AmanYaqoob&layout=compact&theme=dark)
+![Stats](https://github-readme-stats.vercel.app/api?username=AmanYaqoob&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&rank_icon=github)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=AmanYaqoob&layout=compact&theme=tokyonight&hide_border=true&langs_count=8)
